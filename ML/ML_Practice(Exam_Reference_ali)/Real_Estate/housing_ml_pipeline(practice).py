@@ -169,21 +169,29 @@ def phase_5_joblib_model_persistence(model, scaler, feature_names):
     # TODO 1: Define artifact paths:
     #         - model_path = "housing_regressor.joblib"
     #         - scaler_path = "housing_scaler.joblib"
-
+    model_path = "housing_regressor.joblib"
+    scaler_path = "housing_scaler.joblib"
     # TODO 2: Save model and scaler to disk using joblib.dump():
     #         - joblib.dump(model, model_path)
     #         - joblib.dump(scaler, scaler_path)
     #         - print("Regression Model and Scaler successfully saved using joblib.")
+    joblib.dump(model,model_path)
+    joblib.dump(scaler,scaler_path)
 
     # TODO 3: Load artifacts using joblib.load():
     #         - loaded_model = joblib.load(model_path)
     #         - loaded_scaler = joblib.load(scaler_path)
+    loaded_model = joblib.load(model_path)
+    loaded_scaler = joblib.load(scaler_path)
 
     # TODO 4: Create a sample house DataFrame with zeros matching feature_names:
     #         - sample_house = pd.DataFrame([np.zeros(len(feature_names))], columns=feature_names)
+    sample_house = pd.DataFrame([np.zeros(len(feature_names))],columns=feature_names)
 
     # TODO 5: Scale sample house features using loaded_scaler.transform(sample_house)
-
+    sample_scaled = loaded_scaler.transform(sample_house)
+    predicted_price= loaded_model.predict(sample_scaled)[0]
+    print(predicted_price)
     # TODO 6: Predict estimated valuation:
     #         - predicted_price = loaded_model.predict(sample_scaled)[0]
     #         - print(f"Sample House Predicted Valuation: ${predicted_price:,.2f}")

@@ -1,0 +1,47 @@
+# Datasets & Hugging Face Cache (60+ GB Parquet shards excluded)
+dataset/
+*.parquet
+.cache/
+
+# Scratch & Temporary Working Files
+scratch/
+*.tmp
+*.bak
+*.log
+*.zip
+*.tar.gz
+*.tar
+
+# Model Checkpoints & Large Weight Binaries
+*checkpoints*/
+*output*/
+final_trilingual_adapter*/
+model_adapter/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Jupyter & IDEs
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Environment & OS
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini

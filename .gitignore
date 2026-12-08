@@ -76,3 +76,12 @@ ML/archive/
 !Python/Day_07_Practice_assignment/server_access.log
 *.tmp
 *.bak
+*.out
+
+# ==========================
+# Agent State & Generated Handbook Build Artifacts
+# ==========================
+.gravitas/
+build_perfect_handbook.py
+handbook_clean.tex
+handbook_clean.pdf

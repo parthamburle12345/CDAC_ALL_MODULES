@@ -3,7 +3,7 @@
 > **CDAC PGCP (Post Graduate Certificate Program) — Complete Coursework, Assignments, Projects & Notes**
 
 [![GitHub](https://img.shields.io/badge/GitHub-parthamburle12345-blue?logo=github)](https://github.com/parthamburle12345/CDAC_ALL_MODULES)
-![Last Updated](https://img.shields.io/badge/Last%20Updated-November%202026-green)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-December%202026-green)
 
 ---
 
@@ -15,10 +15,13 @@
   - [Python](#-python)
   - [Data Analytics](#-data-analytics)
   - [Machine Learning (ML)](#-machine-learning-ml)
+  - [Deep Neural Networks (DNN)](#-deep-neural-networks-dnn)
+  - [Natural Language Processing (NLP)](#-natural-language-processing-nlp)
   - [Java (Advanced Course)](#-java-advanced-course)
   - [Java Core (AC Course)](#-java-core-ac-course)
   - [Mathematics & Statistics for AI](#-mathematics--statistics-for-ai)
   - [Project CDAC](#-project-cdac)
+  - [Syllabus, Question Banks & Interview Prep](#-syllabus-question-banks--interview-prep)
 - [Tech Stack](#-tech-stack)
 - [How to Use](#-how-to-use)
 - [Author](#-author)
@@ -27,7 +30,7 @@
 
 ## 🎯 Overview
 
-This repository contains **all coursework, practical assignments, daily class examples, notes, and projects** from the CDAC PGCP (Aug 2026 Batch) program. It covers the complete curriculum across **7 modules** with **900+ files** of code, notebooks, documentation, and datasets.
+This repository contains **all coursework, practical assignments, daily class examples, notes, exam prep, and projects** from the CDAC PGCP (Aug 2026 Batch) program. It covers the curriculum across **9 coursework modules plus syllabus, question banks, and interview prep** with **1,100+ files** of code, notebooks, documentation, and datasets.
 
 ---
 
@@ -39,10 +42,16 @@ CDAC_ALL_MODULES/
 ├── Python/                              # Python Programming (Day 1–11)
 ├── Data Analytics/                      # Data Analytics with Python (Day 1–12)
 ├── ML/                                  # Machine Learning (Day 1–11)
+├── DNN/                                 # Deep Neural Networks (Day 1–9 + Practice & MCQs)
+├── NLP/                                 # Natural Language Processing (Day 1–2)
 ├── JAVA/                                # Java Advanced Course (Assignments & Projects)
 ├── javaCore(AC_course)/                 # Java Core (AC Course — Day 1–13)
-├── Mathematics and Statistics for AI/   # Math & Stats (Day 1–3)
+├── Mathematics and Statistics for AI/   # Math & Stats (Day 1–7 Session PDFs & Notes)
 ├── Project_CDAC/                        # CDAC Capstone Project — AI Code Review
+├── 001_All Syllabus/                    # Official PGCP-AI Module Syllabi (9 PDFs)
+├── CDAC_CMCE_QUESTION_BANK/             # CMCE 700-MCQ Banks, Mock Tests & Reports
+├── Interview/                           # ML Interview Preparation Guides
+├── CDAC PGCP-AI Data Analytics  Practical ML Formula Handbook.pdf
 │
 ├── .gitignore
 └── README.md
@@ -115,6 +124,37 @@ CDAC_ALL_MODULES/
 
 ---
 
+### 🧠 Deep Neural Networks (DNN)
+> **124 files** | Day 1 – Day 9 + Practice Assignments + MCQs
+
+| Folder / File | Description |
+|---------------|-------------|
+| `Day1` – `Day3` | Perceptrons, Neural Network Foundations, PyTorch & TensorFlow basics |
+| `Day4` – `Day5` | Activation Functions, Backpropagation, Cost Functions, Sigmoid evaluation |
+| `Day6` | Shallow Neural Networks, Customer Churn implementations (PyTorch & TF) |
+| `Day7` | L1/L2 Regularization, Frobenius Norm & Hyperparameters |
+| `Day8` | Dropout, Early Stopping, Data Augmentation & Gradient Checking |
+| `Day9` | Batch Normalization & Data Normalization |
+| `Practice_Assignment/` & `Dummy_Practice_Assignment/` | Solved and unsolved PyTorch/TensorFlow lab assignments |
+| `MCQS/` & `DAY1_DAY7(MCQS).docx` | Deep Learning MCQ study guide, text bank & slides |
+| `Deep Learning*.pdf` | Comprehensive Deep Learning reference textbooks |
+
+**Topics Covered:** Perceptrons, PyTorch, TensorFlow, Activation Functions, Backpropagation, Regularization (L1/L2), Dropout, Early Stopping, Gradient Checking, Batch Normalization
+
+---
+
+### 💬 Natural Language Processing (NLP)
+> **30 files** | Day 1 – Day 2
+
+| Folder | Description |
+|--------|-------------|
+| `DAY 1` | Dependency Parsing (spaCy), Zipf's Law (NLTK), Paradigmatic/Syntagmatic relations, PMI Collocations, Mini Dialogue System, Sentiment Analysis |
+| `DAY 2` | Tokenization, Stop-Word Removal, POS Tagging, Morphological Analysis & Synthesis, Shallow Parsing slides & `DisneylandReviews.csv` |
+
+**Topics Covered:** Tokenization, Stemming, POS Tagging, Dependency & Shallow Parsing, NLTK, spaCy, Collocations (PMI), Sentiment Analysis
+
+---
+
 ### ☕ Java (Advanced Course)
 > **68 files** | Assignments + Projects (Eclipse Workspace)
 
@@ -147,15 +187,16 @@ CDAC_ALL_MODULES/
 ---
 
 ### 📐 Mathematics & Statistics for AI
-> **5 files** | Day 1 – Day 3
+> **18 files** | Day 1 – Day 7
 
 | Folder | Description |
 |--------|-------------|
 | `DAY 1` | Fundamentals |
 | `DAY 2` | Linear Algebra / Probability |
 | `DAY 3` | Statistics for AI |
+| `01_Data/01_Data/DAY 1` – `DAY 7` | Maths & AI-ML training session PDFs (including SVD examples) |
 
-**Topics Covered:** Linear Algebra, Probability, Statistics, Mathematical Foundations for AI/ML
+**Topics Covered:** Linear Algebra, SVD, Probability, Statistics, Mathematical Foundations for AI/ML
 
 ---
 
@@ -180,16 +221,29 @@ CDAC_ALL_MODULES/
 
 ---
 
+### 📚 Syllabus, Question Banks & Interview Prep
+> **78 files** | Exam Prep, Syllabi & Revision Handbooks
+
+| Folder / File | Description |
+|---------------|-------------|
+| `001_All Syllabus/` | Official module syllabus PDFs (Modules 01–09) |
+| `CDAC_CMCE_QUESTION_BANK/` | 700-MCQ banks & Mock Tests (01–12) for AI Math, Advanced Programming (Java/Python), Data Analytics & Practical ML + `05_MASTER_REPORT/` |
+| `Interview/` | `Commonly Asked ML Interview Questions (1).pdf` |
+| `CDAC PGCP-AI Data Analytics  Practical ML Formula Handbook.pdf` | CCEE / CMCE Formula & Revision Handbook |
+
+---
+
 ## 🛠 Tech Stack
 
 | Category | Technologies |
 |----------|-------------|
 | **Languages** | Python, Java |
 | **Data Science** | NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn |
-| **Web** | Flask, REST APIs |
-| **ML/AI** | Transformers, Fine-tuning, Model Evaluation |
+| **Deep Learning & NLP** | PyTorch, TensorFlow, NLTK, spaCy |
+| **Web & APIs** | Flask, FastAPI, REST APIs |
+| **ML / GenAI** | Transformers, QLoRA Fine-tuning, Model Evaluation |
 | **Tools** | Jupyter Notebook, Eclipse, IntelliJ IDEA, VS Code |
-| **Platforms** | Kaggle (A100 GPU), GitHub |
+| **Platforms** | Kaggle (T4 / A100 GPU), GitHub |
 
 ---
 
